@@ -99,7 +99,7 @@ File berikut dibuat otomatis saat GUI dipakai dan tidak ikut di repo: `config.js
 Gunakan `git clone`, **jangan** tombol *Download ZIP*. File APK disimpan lewat Git LFS, dan ZIP dari GitHub hanya berisi file penunjuk kecil, bukan APK sebenarnya.
 
 ```powershell
-git clone https://github.com/GANTI-USERNAME/GANTI-NAMA-REPO.git C:\DebloatTV
+git clone https://github.com/febrianoahero/DebloatTV.git C:\DebloatTV
 cd C:\DebloatTV
 ```
 
