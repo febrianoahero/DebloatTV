@@ -78,7 +78,7 @@ TV non-Android (Samsung Tizen, LG webOS, Roku, Vizio, Hisense VIDAA) tidak diduk
 
 ```
 DebloatTV/
-├── App/                        APK aplikasi tambahan (SmartTube, Nuvio, dst.)
+├── App/                        APK aplikasi tambahan (SmartTube, Idlix, dst.)
 ├── Launcher/                   APK launcher (ArsyanTV, GlassTV, tvOS)
 ├── cleanyourtv/                salinan repo CleanYourTV (lisensi MIT)
 ├── SS/                         screenshot untuk README
@@ -182,7 +182,6 @@ Launcher adalah aplikasi layar utama (Home) pengganti tampilan bawaan TV yang pe
 | Aplikasi | Ukuran | Deskripsi |
 | --- | ---: | --- |
 | **SmartTube** | 33,9 MB | Klien YouTube gratis dan open-source untuk Android TV: tanpa iklan, antarmuka dirancang untuk layar TV dan remote, mendukung login akun YouTube. [Situs resmi](https://smartyoutubetv.github.io/) |
-| **Nuvio TV** (`app-full-universal-release.apk`) | 132,1 MB | Pemutar media open-source (GPLv3) untuk Android TV, dibangun dengan Kotlin dan Jetpack Compose, yang memakai ekosistem addon Stremio. Aplikasinya sendiri tidak berisi konten; sumber tayangan ditentukan oleh addon yang Anda pasang. [Repo resmi](https://github.com/NuvioMedia/NuvioTV) |
 | **Idlix** | 4,0 MB | Aplikasi streaming film dan serial pihak ketiga. |
 | **MovieBox** | 39,7 MB | Aplikasi streaming film dan serial pihak ketiga. |
 | **DopamineTV** | 8,6 MB | _(deskripsi belum diisi)_ |
