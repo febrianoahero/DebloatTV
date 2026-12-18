@@ -1,0 +1,13 @@
+# File yang dibuat saat GUI dijalankan (di folder utama saja)
+/config.json
+/gui-log.txt
+/backup/
+
+# Virtualenv dan cache Python milik cleanyourtv (dibuat otomatis oleh GUI)
+cleanyourtv/tools/venv/
+__pycache__/
+*.pyc
+
+# Windows
+Thumbs.db
+desktop.ini
